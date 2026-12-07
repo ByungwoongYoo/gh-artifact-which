@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "actions-artifact-which"
+version = "0.1.0"
+description = "List same-name GitHub Actions artifacts and select by ID."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+artifact-which = "artifact_which:main"
+
+[tool.setuptools]
+py-modules = ["artifact_which"]
